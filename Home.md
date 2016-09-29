@@ -1,5 +1,5 @@
 #Simulating and Analyzing Marine Isolation By Distance Models
-This is an open notebook of my endeavors to simulate gene flow and demography in a marine system, and then analyze the results with various methods to see how they perform. I am using IBDsim for the simulations.
+This is an open notebook of my endeavors to simulate gene flow and demography in a marine system, and then analyze the results with various methods to see how they perform. I am using [IBDsim](http://www1.montpellier.inra.fr/CBGP/software/ibdsim/) for the simulations.
 
 ### 9/5/16
 
