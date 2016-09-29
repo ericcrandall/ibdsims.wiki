@@ -28,4 +28,5 @@ I am running Migrate on 7 distinct models (3 separate runs of 3 replicates each)
   * Full Stepping-stone model with 5 demes
   * 2 parameter stepping-stone model (one shared m, one shared theta) for 10 demes
   * 2 parameter stepping-stone model for 5 demes
-  * Runs are being tracked on README.md
+
+Runs are being tracked [here](https://github.com/ericcrandall/ibdsims/wiki/Migrate-Run-Tracker)
