@@ -21,11 +21,11 @@ The datasets are
 
 I am running Migrate on 7 distinct models (3 separate runs of 3 replicates each). The models are:
 
-Panmixia
-Island model with 10 demes
-Island model with 5 demes
-Full Stepping-stone model with 10 demes
-Full Stepping-stone model with 5 demes
-2 parameter stepping-stone model (one shared m, one shared theta) for 10 demes
-2 parameter stepping-stone model for 5 demes
-Runs are being tracked on README.md
+  * Panmixia
+  * Island model with 10 demes
+  * Island model with 5 demes
+  * Full Stepping-stone model with 10 demes
+  * Full Stepping-stone model with 5 demes
+  * 2 parameter stepping-stone model (one shared m, one shared theta) for 10 demes
+  * 2 parameter stepping-stone model for 5 demes
+  * Runs are being tracked on README.md
