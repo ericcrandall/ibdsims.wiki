@@ -141,7 +141,43 @@ panmixia/
 Your job 3236 ("migrate") has been submitted
 done submitting 7 runs
 
-
+Two more panmictic runs for msats
+[sgulamhu@campusrocks3 ~/migrate_singlepop2]$ ../submitter_all_ibd.sh
+10island/
+Your job 3281 ("migrate") has been submitted
+10stepping.stone/
+Your job 3282 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3283 ("migrate") has been submitted
+5island/
+Your job 3284 ("migrate") has been submitted
+5stepping.stone/
+Your job 3285 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3286 ("migrate") has been submitted
+panmixia/
+Your job 3287 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/migrate_singlepop2]$ ../migrate_sing
+migrate_singlepop1/ migrate_singlepop2/ migrate_singlepop3/ 
+[sgulamhu@campusrocks3 ~/migrate_singlepop2]$ cd ../migrate_singlepop3
+[sgulamhu@campusrocks3 ~/migrate_singlepop3]$ ../submitter_all_ibd.sh
+10island/
+Your job 3288 ("migrate") has been submitted
+10stepping.stone/
+Your job 3289 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3290 ("migrate") has been submitted
+5island/
+Your job 3291 ("migrate") has been submitted
+5stepping.stone/
+Your job 3292 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3293 ("migrate") has been submitted
+panmixia/
+Your job 3294 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/migrate_singlepop3]$ 
 
 
 ```
