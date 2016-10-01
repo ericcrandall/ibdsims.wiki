@@ -179,5 +179,42 @@ Your job 3294 ("migrate") has been submitted
 done submitting 7 runs
 [sgulamhu@campusrocks3 ~/migrate_singlepop3]$ 
 
+two more single pop runs for mtdna
+[sgulamhu@campusrocks3 ~/migrate_mtdna_singlepop2]$ ../submitter_all_ibd.sh
+10island/
+Your job 3295 ("migrate") has been submitted
+10stepping.stone/
+Your job 3296 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3297 ("migrate") has been submitted
+5island/
+Your job 3298 ("migrate") has been submitted
+5stepping.stone/
+Your job 3299 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3300 ("migrate") has been submitted
+panmixia/
+Your job 3301 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/migrate_mtdna_singlepop2]$ cd ..
+[sgulamhu@campusrocks3 ~]$ cd migrate_mtdna_singlepop3
+[sgulamhu@campusrocks3 ~/migrate_mtdna_singlepop3]$ ../submitter_all_ibd.sh
+10island/
+Your job 3302 ("migrate") has been submitted
+10stepping.stone/
+Your job 3303 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3304 ("migrate") has been submitted
+5island/
+Your job 3305 ("migrate") has been submitted
+5stepping.stone/
+Your job 3306 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3307 ("migrate") has been submitted
+panmixia/
+Your job 3308 ("migrate") has been submitted
+done submitting 7 runs
+
+
 
 ```
