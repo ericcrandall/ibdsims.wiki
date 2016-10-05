@@ -233,6 +233,42 @@ panmixia/
 Your job 3546 ("migrate") has been submitted
 done submitting 7 runs
 
+2nd replicate dataset - first run Pareto2_2
+[sgulamhu@campusrocks3 ~/migrate_pareto2_2_1]$ ../submitter_all_ibd.sh
+10island/
+Your job 3563 ("migrate") has been submitted
+10stepping.stone/
+Your job 3564 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3565 ("migrate") has been submitted
+5island/
+Your job 3566 ("migrate") has been submitted
+5stepping.stone/
+Your job 3567 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3568 ("migrate") has been submitted
+panmixia/
+Your job 3569 ("migrate") has been submitted
+done submitting 7 runs
+
+3rd replicate dataset 1st run
+[sgulamhu@campusrocks3 ~/migrate_pareto2_3_1]$ ../submitter_all_ibd.sh
+10island/
+Your job 3570 ("migrate") has been submitted
+10stepping.stone/
+Your job 3571 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3572 ("migrate") has been submitted
+5island/
+Your job 3573 ("migrate") has been submitted
+5stepping.stone/
+Your job 3574 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3575 ("migrate") has been submitted
+panmixia/
+Your job 3576 ("migrate") has been submitted
+done submitting 7 runs
+
 
 
 ```
