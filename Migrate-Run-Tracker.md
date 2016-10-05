@@ -215,6 +215,24 @@ panmixia/
 Your job 3308 ("migrate") has been submitted
 done submitting 7 runs
 
+Single Panmictic Population Simulated by Fastsimcoal2
+[sgulamhu@campusrocks3 ~/migrate_singlepop4]$ ../submitter_all_ibd.sh
+10island/
+Your job 3540 ("migrate") has been submitted
+10stepping.stone/
+Your job 3541 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3542 ("migrate") has been submitted
+5island/
+Your job 3543 ("migrate") has been submitted
+5stepping.stone/
+Your job 3544 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3545 ("migrate") has been submitted
+panmixia/
+Your job 3546 ("migrate") has been submitted
+done submitting 7 runs
+
 
 
 ```
