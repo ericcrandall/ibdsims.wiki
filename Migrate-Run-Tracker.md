@@ -269,6 +269,77 @@ panmixia/
 Your job 3576 ("migrate") has been submitted
 done submitting 7 runs
 
+2nd replicate dataset 2nd run
+[sgulamhu@campusrocks3 ~/migrate_pareto2_2_2]$ ../submitter_all_ibd.sh
+10island/
+Your job 3661 ("migrate") has been submitted
+10stepping.stone/
+Your job 3662 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3663 ("migrate") has been submitted
+5island/
+Your job 3664 ("migrate") has been submitted
+5stepping.stone/
+Your job 3665 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3666 ("migrate") has been submitted
+panmixia/
+Your job 3667 ("migrate") has been submitted
+done submitting 7 runs
+
+3rd replicate dataset 2nd run
+[sgulamhu@campusrocks3 ~/migrate_pareto2_3_2]$ ../submitter_all_ibd.sh
+10island/
+Your job 3668 ("migrate") has been submitted
+10stepping.stone/
+Your job 3669 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3670 ("migrate") has been submitted
+5island/
+Your job 3671 ("migrate") has been submitted
+5stepping.stone/
+Your job 3672 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3673 ("migrate") has been submitted
+panmixia/
+Your job 3674 ("migrate") has been submitted
+done submitting 7 runs
+
+4th replicate dataset 1st run
+[sgulamhu@campusrocks3 ~/migrate_pareto2_4_1]$ ../submitter_all_ibd.sh
+10island/
+Your job 3675 ("migrate") has been submitted
+10stepping.stone/
+Your job 3676 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3677 ("migrate") has been submitted
+5island/
+Your job 3678 ("migrate") has been submitted
+5stepping.stone/
+Your job 3679 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3680 ("migrate") has been submitted
+panmixia/
+Your job 3681 ("migrate") has been submitted
+done submitting 7 runs
+
+5th replicate dataset 1st run
+[sgulamhu@campusrocks3 ~/migrate_pareto2_5_1]$ ../submitter_all_ibd.sh
+10island/
+Your job 3682 ("migrate") has been submitted
+10stepping.stone/
+Your job 3683 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3684 ("migrate") has been submitted
+5island/
+Your job 3685 ("migrate") has been submitted
+5stepping.stone/
+Your job 3686 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3687 ("migrate") has been submitted
+panmixia/
+Your job 3688 ("migrate") has been submitted
+done submitting 7 runs
 
 
 ```
