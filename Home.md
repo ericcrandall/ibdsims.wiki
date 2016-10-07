@@ -10,7 +10,7 @@ I am also going to try a variety of markers, including mtDNA, msats and SNPS. To
 The sets of simulation parameters are (See simul_pars file in each simulation folder):
 
   * Zeta dispersal distribution over 100x1 matrix(shape=2, emmigration rate =0.5) Ne of each deme is 10,000; logistic growth from 10x1 matrix, each with Ne=1000 started 10,000 generations ago. Sampled 20 individuals every 10 demes, starting at deme 5.
-  * Single panmictic population of Ne=1,000,000; logistic growth from Ne=10,000 starting 10,000 generations ago. Sampled 200 individuals
+  * Single panmictic population of Ne=1,000,000; instantaneous growth from Ne=10,000 starting 10,000 generations ago. Sampled 200 individuals, simulated in Fastsimcoal2.
 
 The datasets are
 
@@ -28,5 +28,7 @@ I am running Migrate on 7 distinct models (3 separate runs of 3 replicates each)
   * Full Stepping-stone model with 5 demes
   * 2 parameter stepping-stone model (one shared m, one shared theta) for 10 demes
   * 2 parameter stepping-stone model for 5 demes
-
 Runs are being tracked [here](https://github.com/ericcrandall/ibdsims/wiki/Migrate-Run-Tracker)
+
+### 10/4/16
+Started new runs on a second and third replicate of the IBD simulation.
