@@ -427,4 +427,93 @@ panmixia/
 Your job 3779 ("migrate") has been submitted
 done submitting 7 runs
 
+Two more panmictic replicates
+sgulamhu@campusrocks3 ~/migrate_singlepop2]$ ../submitter_all_ibd.sh
+10island/
+Your job 3888 ("migrate") has been submitted
+10stepping.stone/
+Your job 3889 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3890 ("migrate") has been submitted
+5island/
+Your job 3891 ("migrate") has been submitted
+5stepping.stone/
+Your job 3892 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3893 ("migrate") has been submitted
+panmixia/
+Your job 3894 ("migrate") has been submitted
+done submitting 7 runs
+
+[sgulamhu@campusrocks3 ~/migrate_singlepop3]$ ../submitter_all_ibd.sh
+10island/
+Your job 3895 ("migrate") has been submitted
+10stepping.stone/
+Your job 3896 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3897 ("migrate") has been submitted
+5island/
+Your job 3898 ("migrate") has been submitted
+5stepping.stone/
+Your job 3899 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3900 ("migrate") has been submitted
+panmixia/
+Your job 3901 ("migrate") has been submitted
+done submitting 7 runs
+
+A 2nd run on the first panmixia replicate
+[sgulamhu@campusrocks3 ~/migrate_singlepop4_2]$ ../submitter_all_ibd.sh
+10island/
+Your job 3916 ("migrate") has been submitted
+10stepping.stone/
+Your job 3917 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3918 ("migrate") has been submitted
+5island/
+Your job 3919 ("migrate") has been submitted
+5stepping.stone/
+Your job 3920 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3921 ("migrate") has been submitted
+panmixia/
+Your job 3922 ("migrate") has been submitted
+done submitting 7 runs
+
+
+2nd runs on the 4th and 5th replicates.
+[sgulamhu@campusrocks3 ~/migrate_pareto2_4_2]$ ../submitter_all_ibd.sh
+10island/
+Your job 3902 ("migrate") has been submitted
+10stepping.stone/
+Your job 3903 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3904 ("migrate") has been submitted
+5island/
+Your job 3905 ("migrate") has been submitted
+5stepping.stone/
+Your job 3906 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3907 ("migrate") has been submitted
+panmixia/
+Your job 3908 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/migrate_pareto2_4_2]$ cd ../migrate_pareto2_5_2
+[sgulamhu@campusrocks3 ~/migrate_pareto2_5_2]$ ../submitter_all_ibd.sh
+10island/
+Your job 3909 ("migrate") has been submitted
+10stepping.stone/
+Your job 3910 ("migrate") has been submitted
+10stepping.stone1/
+Your job 3911 ("migrate") has been submitted
+5island/
+Your job 3912 ("migrate") has been submitted
+5stepping.stone/
+Your job 3913 ("migrate") has been submitted
+5stepping.stone1/
+Your job 3914 ("migrate") has been submitted
+panmixia/
+Your job 3915 ("migrate") has been submitted
+done submitting 7 runs
+
 ```
