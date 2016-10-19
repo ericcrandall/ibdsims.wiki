@@ -516,4 +516,59 @@ panmixia/
 Your job 3915 ("migrate") has been submitted
 done submitting 7 runs
 
+3 runs for Porcelain Crab
+[sgulamhu@campusrocks3 ~/petrolisthes_1]$ ../submitter_all_ibd.sh
+4island/
+Your job 4042 ("migrate") has been submitted
+4stepping.stone/
+Your job 4043 ("migrate") has been submitted
+4stepping.stone1/
+Your job 4044 ("migrate") has been submitted
+8island/
+Your job 4045 ("migrate") has been submitted
+8stepping.stone/
+Your job 4046 ("migrate") has been submitted
+8stepping.stone1/
+Your job 4047 ("migrate") has been submitted
+panmixia/
+Your job 4048 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/petrolisthes_1]$ cd ../petrolisthes_2
+[sgulamhu@campusrocks3 ~/petrolisthes_2]$ ../submitter_all_ibd.sh
+4island/
+Your job 4049 ("migrate") has been submitted
+4stepping.stone/
+Your job 4050 ("migrate") has been submitted
+4stepping.stone1/
+Your job 4051 ("migrate") has been submitted
+8island/
+Your job 4052 ("migrate") has been submitted
+8stepping.stone/
+Your job 4053 ("migrate") has been submitted
+8stepping.stone1/
+Your job 4054 ("migrate") has been submitted
+panmixia/
+Your job 4055 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/petrolisthes_2]$ cd ../petro
+petrolisthes_1/ petrolisthes_2/ petrolisthes_3/ 
+[sgulamhu@campusrocks3 ~/petrolisthes_2]$ cd ../petrolisthes_3
+[sgulamhu@campusrocks3 ~/petrolisthes_3]$ ../submi
+submitter_all_ibd.sh~* submitter_all_ibd.sh*  submitter_all.sh*      
+[sgulamhu@campusrocks3 ~/petrolisthes_3]$ ../submitter_all_ibd.sh
+4island/
+Your job 4056 ("migrate") has been submitted
+4stepping.stone/
+Your job 4057 ("migrate") has been submitted
+4stepping.stone1/
+Your job 4058 ("migrate") has been submitted
+8island/
+Your job 4059 ("migrate") has been submitted
+8stepping.stone/
+Your job 4060 ("migrate") has been submitted
+8stepping.stone1/
+Your job 4061 ("migrate") has been submitted
+panmixia/
+Your job 4062 ("migrate") has been submitted
+done submitting 7 runs
 ```
