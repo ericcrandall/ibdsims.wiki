@@ -751,3 +751,179 @@ panmixia/
 Your job 4159 ("migrate") has been submitted
 done submitting 7 runs
 ```
+
+### Midnight, 10/22/2016
+
+```
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep1]$ ../submitter_all_ibd.sh
+10island/
+Your job 5616 ("migrate") has been submitted
+10stepping.stone/
+Your job 5617 ("migrate") has been submitted
+10stepping.stone1/
+Your job 5618 ("migrate") has been submitted
+5island/
+Your job 5619 ("migrate") has been submitted
+5stepping.stone/
+Your job 5620 ("migrate") has been submitted
+5stepping.stone1/
+Your job 5621 ("migrate") has been submitted
+panmixia/
+Your job 5622 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep1]$ cd ../mtdna_stepstone_rep2
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep2]$ ../submitter_all_ibd.sh
+10island/
+Your job 5623 ("migrate") has been submitted
+10stepping.stone/
+Your job 5624 ("migrate") has been submitted
+10stepping.stone1/
+Your job 5625 ("migrate") has been submitted
+5island/
+Your job 5626 ("migrate") has been submitted
+5stepping.stone/
+Your job 5627 ("migrate") has been submitted
+5stepping.stone1/
+Your job 5628 ("migrate") has been submitted
+panmixia/
+Your job 5629 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep2]$ cd ../mtdna_stepstone_rep3
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep3]$ ../submitter_all_ibd.sh
+10island/
+Your job 5630 ("migrate") has been submitted
+10stepping.stone/
+Your job 5631 ("migrate") has been submitted
+10stepping.stone1/
+Your job 5632 ("migrate") has been submitted
+5island/
+Your job 5633 ("migrate") has been submitted
+5stepping.stone/
+Your job 5634 ("migrate") has been submitted
+5stepping.stone1/
+Your job 5635 ("migrate") has been submitted
+panmixia/
+Your job 5636 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep3]$ cd ../mtdna_stepstone_rep4
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep4]$ ../submitter_all_ibd.sh
+10island/
+Your job 5637 ("migrate") has been submitted
+10stepping.stone/
+Your job 5638 ("migrate") has been submitted
+10stepping.stone1/
+Your job 5639 ("migrate") has been submitted
+5island/
+Your job 5640 ("migrate") has been submitted
+5stepping.stone/
+Your job 5641 ("migrate") has been submitted
+5stepping.stone1/
+Your job 5642 ("migrate") has been submitted
+panmixia/
+Your job 5643 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep4]$ cd ../mtdna_stepstone_rep5
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep5]$ ../submitter_all_ibd.sh
+10island/
+Your job 5644 ("migrate") has been submitted
+10stepping.stone/
+Your job 5645 ("migrate") has been submitted
+10stepping.stone1/
+Your job 5646 ("migrate") has been submitted
+5island/
+Your job 5647 ("migrate") has been submitted
+5stepping.stone/
+Your job 5648 ("migrate") has been submitted
+5stepping.stone1/
+Your job 5649 ("migrate") has been submitted
+panmixia/
+Your job 5650 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep5]$ cd ../mtdna_stepstone_rep6
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep6]$ ../submitter_all_ibd.sh
+10island/
+Your job 5651 ("migrate") has been submitted
+10stepping.stone/
+Your job 5652 ("migrate") has been submitted
+10stepping.stone1/
+Your job 5653 ("migrate") has been submitted
+5island/
+Your job 5654 ("migrate") has been submitted
+5stepping.stone/
+Your job 5655 ("migrate") has been submitted
+5stepping.stone1/
+Your job 5656 ("migrate") has been submitted
+panmixia/
+Your job 5657 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep6]$ cd ../mtdna_stepstone_rep7
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep7]$ ../submitter_all_ibd.sh
+10island/
+Your job 5658 ("migrate") has been submitted
+10stepping.stone/
+Your job 5659 ("migrate") has been submitted
+10stepping.stone1/
+Your job 5660 ("migrate") has been submitted
+5island/
+Your job 5661 ("migrate") has been submitted
+5stepping.stone/
+Your job 5662 ("migrate") has been submitted
+5stepping.stone1/
+Your job 5663 ("migrate") has been submitted
+panmixia/
+Your job 5664 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep7]$ cd ../mtdna_stepstone_rep8
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep8]$ ../submitter_all_ibd.sh
+10island/
+Your job 5665 ("migrate") has been submitted
+10stepping.stone/
+Your job 5666 ("migrate") has been submitted
+10stepping.stone1/
+Your job 5667 ("migrate") has been submitted
+5island/
+Your job 5668 ("migrate") has been submitted
+5stepping.stone/
+Your job 5669 ("migrate") has been submitted
+5stepping.stone1/
+Your job 5670 ("migrate") has been submitted
+panmixia/
+Your job 5671 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep8]$ cd ../mtdna_stepstone_rep9
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep9]$ ../submitter_all_ibd.sh
+10island/
+Your job 5672 ("migrate") has been submitted
+10stepping.stone/
+Your job 5673 ("migrate") has been submitted
+10stepping.stone1/
+Your job 5674 ("migrate") has been submitted
+5island/
+Your job 5675 ("migrate") has been submitted
+5stepping.stone/
+Your job 5676 ("migrate") has been submitted
+5stepping.stone1/
+Your job 5677 ("migrate") has been submitted
+panmixia/
+Your job 5678 ("migrate") has been submitted
+done submitting 7 runs
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep9]$ cd ../mtdna_stepstone_rep10
+[sgulamhu@campusrocks3 ~/mtdna_stepstone_rep10]$ ../submitter_all_ibd.sh
+10island/
+Your job 5679 ("migrate") has been submitted
+10stepping.stone/
+Your job 5680 ("migrate") has been submitted
+10stepping.stone1/
+Your job 5681 ("migrate") has been submitted
+5island/
+Your job 5682 ("migrate") has been submitted
+5stepping.stone/
+Your job 5683 ("migrate") has been submitted
+5stepping.stone1/
+Your job 5684 ("migrate") has been submitted
+panmixia/
+Your job 5685 ("migrate") has been submitted
+done submitting 7 runs
+
+
+```
