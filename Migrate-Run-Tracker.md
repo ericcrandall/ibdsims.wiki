@@ -1854,7 +1854,6 @@ panmixia/
 Your job 10072 ("migrate") has been submitted
 done submitting 70 runs
 
-```
 
 [sgulamhu@campusrocks3 ~/zeta2_mtdna_nl4_m0.1]$ ../submitter_all_ibd.sh
 simrep1/
@@ -2008,17 +2007,7 @@ Your job 17445 ("migrate") has been submitted
 panmixia/
 Your job 17446 ("migrate") has been submitted
 done submitting 70 runs
-[sgulamhu@campusrocks3 ~/zeta2_mtdna_nl4_m0.1]$ cd ..
-[sgulamhu@campusrocks3 ~]$ ls
-bio                        Migrate_datafiles_noghost  petrolisthes_1         submitter_all.sh        zeta2_mtdna_nl6_m0.0001
-ezsub.sh                   migrate_mtdna_nl4_m0.01    petrolisthes_2         zeta2_mtdna_nl4_m0.01   zeta2_mtdna_nl6_m0.001
-ibddata                    migrate_mtdna_nl5_m0.001   petrolisthes_3         zeta2_mtdna_nl4_m0.1
-migrate-3.6.11             migrate_mtdna_singlepop    submitter_all_ibd.sh   zeta2_mtdna_nl5_m0.001
-migrate_3.6.11.src.tar.gz  migrate-n                  submitter_all_ibd.sh~  zeta2_mtdna_nl5_m0.01
-[sgulamhu@campusrocks3 ~]$ cd zeta2_mtdna
-zeta2_mtdna_nl4_m0.01/   zeta2_mtdna_nl5_m0.001/  zeta2_mtdna_nl6_m0.0001/ 
-zeta2_mtdna_nl4_m0.1/    zeta2_mtdna_nl5_m0.01/   zeta2_mtdna_nl6_m0.001/  
-[sgulamhu@campusrocks3 ~]$ cd zeta2_mtdna_nl4_m0.01
+
 [sgulamhu@campusrocks3 ~/zeta2_mtdna_nl4_m0.01]$ ../submitter_all_ibd.sh
 simrep1/
 10island/
@@ -2477,3 +2466,6 @@ Your job 17655 ("migrate") has been submitted
 panmixia/
 Your job 17656 ("migrate") has been submitted
 done submitting 70 runs
+
+
+```
