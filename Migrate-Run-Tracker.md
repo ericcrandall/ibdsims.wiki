@@ -2773,5 +2773,923 @@ panmixia/
 Your job 19394 ("migrate") has been submitted
 done submitting 70 runs
 
+[sgulamhu@campusrocks3 ~/migrate_mtdna_stepstone_g10k_Nl4_m0.1]$ ../submitter_all_ibd.sh
+simrep1/
+10island/
+Your job 24140 ("migrate") has been submitted
+10stepping.stone/
+Your job 24141 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24142 ("migrate") has been submitted
+5island/
+Your job 24143 ("migrate") has been submitted
+5stepping.stone/
+Your job 24144 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24145 ("migrate") has been submitted
+panmixia/
+Your job 24146 ("migrate") has been submitted
+simrep10/
+10island/
+Your job 24147 ("migrate") has been submitted
+10stepping.stone/
+Your job 24148 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24149 ("migrate") has been submitted
+5island/
+Your job 24150 ("migrate") has been submitted
+5stepping.stone/
+Your job 24151 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24152 ("migrate") has been submitted
+panmixia/
+Your job 24153 ("migrate") has been submitted
+simrep2/
+10island/
+Your job 24154 ("migrate") has been submitted
+10stepping.stone/
+Your job 24155 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24156 ("migrate") has been submitted
+5island/
+Your job 24157 ("migrate") has been submitted
+5stepping.stone/
+Your job 24158 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24159 ("migrate") has been submitted
+panmixia/
+Your job 24160 ("migrate") has been submitted
+simrep3/
+10island/
+Your job 24161 ("migrate") has been submitted
+10stepping.stone/
+Your job 24162 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24163 ("migrate") has been submitted
+5island/
+Your job 24164 ("migrate") has been submitted
+5stepping.stone/
+Your job 24165 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24166 ("migrate") has been submitted
+panmixia/
+Your job 24167 ("migrate") has been submitted
+simrep4/
+10island/
+Your job 24168 ("migrate") has been submitted
+10stepping.stone/
+Your job 24169 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24170 ("migrate") has been submitted
+5island/
+Your job 24171 ("migrate") has been submitted
+5stepping.stone/
+Your job 24172 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24173 ("migrate") has been submitted
+panmixia/
+Your job 24174 ("migrate") has been submitted
+simrep5/
+10island/
+Your job 24175 ("migrate") has been submitted
+10stepping.stone/
+Your job 24176 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24177 ("migrate") has been submitted
+5island/
+Your job 24178 ("migrate") has been submitted
+5stepping.stone/
+Your job 24179 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24180 ("migrate") has been submitted
+panmixia/
+Your job 24181 ("migrate") has been submitted
+simrep6/
+10island/
+Your job 24182 ("migrate") has been submitted
+10stepping.stone/
+Your job 24183 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24184 ("migrate") has been submitted
+5island/
+Your job 24185 ("migrate") has been submitted
+5stepping.stone/
+Your job 24186 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24187 ("migrate") has been submitted
+panmixia/
+Your job 24188 ("migrate") has been submitted
+simrep7/
+10island/
+Your job 24189 ("migrate") has been submitted
+10stepping.stone/
+Your job 24190 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24191 ("migrate") has been submitted
+5island/
+Your job 24192 ("migrate") has been submitted
+5stepping.stone/
+Your job 24193 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24194 ("migrate") has been submitted
+panmixia/
+Your job 24195 ("migrate") has been submitted
+simrep8/
+10island/
+Your job 24196 ("migrate") has been submitted
+10stepping.stone/
+Your job 24197 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24198 ("migrate") has been submitted
+5island/
+Your job 24199 ("migrate") has been submitted
+5stepping.stone/
+Your job 24200 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24201 ("migrate") has been submitted
+panmixia/
+Your job 24202 ("migrate") has been submitted
+simrep9/
+10island/
+Your job 24203 ("migrate") has been submitted
+10stepping.stone/
+Your job 24204 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24205 ("migrate") has been submitted
+5island/
+Your job 24206 ("migrate") has been submitted
+5stepping.stone/
+Your job 24207 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24208 ("migrate") has been submitted
+panmixia/
+Your job 24209 ("migrate") has been submitted
+done submitting 70 runs
 
+
+[sgulamhu@campusrocks3 ~/migrate_mtdna_stepstone_g10k_Nl4_m0.01]$ ../submitter_all_ibd.sh
+simrep1/
+10island/
+Your job 24210 ("migrate") has been submitted
+10stepping.stone/
+Your job 24211 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24212 ("migrate") has been submitted
+5island/
+Your job 24213 ("migrate") has been submitted
+5stepping.stone/
+Your job 24214 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24215 ("migrate") has been submitted
+panmixia/
+Your job 24216 ("migrate") has been submitted
+simrep10/
+10island/
+Your job 24217 ("migrate") has been submitted
+10stepping.stone/
+Your job 24218 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24219 ("migrate") has been submitted
+5island/
+Your job 24220 ("migrate") has been submitted
+5stepping.stone/
+Your job 24221 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24222 ("migrate") has been submitted
+panmixia/
+Your job 24223 ("migrate") has been submitted
+simrep2/
+10island/
+Your job 24224 ("migrate") has been submitted
+10stepping.stone/
+Your job 24225 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24226 ("migrate") has been submitted
+5island/
+Your job 24227 ("migrate") has been submitted
+5stepping.stone/
+Your job 24228 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24229 ("migrate") has been submitted
+panmixia/
+Your job 24230 ("migrate") has been submitted
+simrep3/
+10island/
+Your job 24231 ("migrate") has been submitted
+10stepping.stone/
+Your job 24232 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24233 ("migrate") has been submitted
+5island/
+Your job 24234 ("migrate") has been submitted
+5stepping.stone/
+Your job 24235 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24236 ("migrate") has been submitted
+panmixia/
+Your job 24237 ("migrate") has been submitted
+simrep4/
+10island/
+Your job 24238 ("migrate") has been submitted
+10stepping.stone/
+Your job 24239 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24240 ("migrate") has been submitted
+5island/
+Your job 24241 ("migrate") has been submitted
+5stepping.stone/
+Your job 24242 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24243 ("migrate") has been submitted
+panmixia/
+Your job 24244 ("migrate") has been submitted
+simrep5/
+10island/
+Your job 24245 ("migrate") has been submitted
+10stepping.stone/
+Your job 24246 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24247 ("migrate") has been submitted
+5island/
+Your job 24248 ("migrate") has been submitted
+5stepping.stone/
+Your job 24249 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24250 ("migrate") has been submitted
+panmixia/
+Your job 24251 ("migrate") has been submitted
+simrep6/
+10island/
+Your job 24252 ("migrate") has been submitted
+10stepping.stone/
+Your job 24253 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24254 ("migrate") has been submitted
+5island/
+Your job 24255 ("migrate") has been submitted
+5stepping.stone/
+Your job 24256 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24257 ("migrate") has been submitted
+panmixia/
+Your job 24258 ("migrate") has been submitted
+simrep7/
+10island/
+Your job 24259 ("migrate") has been submitted
+10stepping.stone/
+Your job 24260 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24261 ("migrate") has been submitted
+5island/
+Your job 24262 ("migrate") has been submitted
+5stepping.stone/
+Your job 24263 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24264 ("migrate") has been submitted
+panmixia/
+Your job 24265 ("migrate") has been submitted
+simrep8/
+10island/
+Your job 24266 ("migrate") has been submitted
+10stepping.stone/
+Your job 24267 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24268 ("migrate") has been submitted
+5island/
+Your job 24269 ("migrate") has been submitted
+5stepping.stone/
+Your job 24270 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24271 ("migrate") has been submitted
+panmixia/
+Your job 24272 ("migrate") has been submitted
+simrep9/
+10island/
+Your job 24273 ("migrate") has been submitted
+10stepping.stone/
+Your job 24274 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24275 ("migrate") has been submitted
+5island/
+Your job 24276 ("migrate") has been submitted
+5stepping.stone/
+Your job 24277 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24278 ("migrate") has been submitted
+panmixia/
+Your job 24279 ("migrate") has been submitted
+done submitting 70 runs
+
+[sgulamhu@campusrocks3 ~/migrate_mtdna_stepstone_g10k_Nl5_m0.01]$ ../submitter_all_ibd.sh
+simrep1/
+10island/
+Your job 24280 ("migrate") has been submitted
+10stepping.stone/
+Your job 24281 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24282 ("migrate") has been submitted
+5island/
+Your job 24283 ("migrate") has been submitted
+5stepping.stone/
+Your job 24284 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24285 ("migrate") has been submitted
+panmixia/
+Your job 24286 ("migrate") has been submitted
+simrep10/
+10island/
+Your job 24287 ("migrate") has been submitted
+10stepping.stone/
+Your job 24288 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24289 ("migrate") has been submitted
+5island/
+Your job 24290 ("migrate") has been submitted
+5stepping.stone/
+Your job 24291 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24292 ("migrate") has been submitted
+panmixia/
+Your job 24293 ("migrate") has been submitted
+simrep2/
+10island/
+Your job 24294 ("migrate") has been submitted
+10stepping.stone/
+Your job 24295 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24296 ("migrate") has been submitted
+5island/
+Your job 24297 ("migrate") has been submitted
+5stepping.stone/
+Your job 24298 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24299 ("migrate") has been submitted
+panmixia/
+Your job 24300 ("migrate") has been submitted
+simrep3/
+10island/
+Your job 24301 ("migrate") has been submitted
+10stepping.stone/
+Your job 24302 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24303 ("migrate") has been submitted
+5island/
+Your job 24304 ("migrate") has been submitted
+5stepping.stone/
+Your job 24305 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24306 ("migrate") has been submitted
+panmixia/
+Your job 24307 ("migrate") has been submitted
+simrep4/
+10island/
+Your job 24308 ("migrate") has been submitted
+10stepping.stone/
+Your job 24309 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24310 ("migrate") has been submitted
+5island/
+Your job 24311 ("migrate") has been submitted
+5stepping.stone/
+Your job 24312 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24313 ("migrate") has been submitted
+panmixia/
+Your job 24314 ("migrate") has been submitted
+simrep5/
+10island/
+Your job 24315 ("migrate") has been submitted
+10stepping.stone/
+Your job 24316 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24317 ("migrate") has been submitted
+5island/
+Your job 24318 ("migrate") has been submitted
+5stepping.stone/
+Your job 24319 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24320 ("migrate") has been submitted
+panmixia/
+Your job 24321 ("migrate") has been submitted
+simrep6/
+10island/
+Your job 24322 ("migrate") has been submitted
+10stepping.stone/
+Your job 24323 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24324 ("migrate") has been submitted
+5island/
+Your job 24325 ("migrate") has been submitted
+5stepping.stone/
+Your job 24326 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24327 ("migrate") has been submitted
+panmixia/
+Your job 24328 ("migrate") has been submitted
+simrep7/
+10island/
+Your job 24329 ("migrate") has been submitted
+10stepping.stone/
+Your job 24330 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24331 ("migrate") has been submitted
+5island/
+Your job 24332 ("migrate") has been submitted
+5stepping.stone/
+Your job 24333 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24334 ("migrate") has been submitted
+panmixia/
+Your job 24335 ("migrate") has been submitted
+simrep8/
+10island/
+Your job 24336 ("migrate") has been submitted
+10stepping.stone/
+Your job 24337 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24338 ("migrate") has been submitted
+5island/
+Your job 24339 ("migrate") has been submitted
+5stepping.stone/
+Your job 24340 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24341 ("migrate") has been submitted
+panmixia/
+Your job 24342 ("migrate") has been submitted
+simrep9/
+10island/
+Your job 24343 ("migrate") has been submitted
+10stepping.stone/
+Your job 24344 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24345 ("migrate") has been submitted
+5island/
+Your job 24346 ("migrate") has been submitted
+5stepping.stone/
+Your job 24347 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24348 ("migrate") has been submitted
+panmixia/
+Your job 24349 ("migrate") has been submitted
+done submitting 70 runs
+
+[sgulamhu@campusrocks3 ~/migrate_mtdna_stepstone_g10k_Nl5_m0.001]$ ../submitter_all_ibd.sh
+simrep1/
+10island/
+Your job 24350 ("migrate") has been submitted
+10stepping.stone/
+Your job 24351 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24352 ("migrate") has been submitted
+5island/
+Your job 24353 ("migrate") has been submitted
+5stepping.stone/
+Your job 24354 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24355 ("migrate") has been submitted
+panmixia/
+Your job 24356 ("migrate") has been submitted
+simrep10/
+10island/
+Your job 24357 ("migrate") has been submitted
+10stepping.stone/
+Your job 24358 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24359 ("migrate") has been submitted
+5island/
+Your job 24360 ("migrate") has been submitted
+5stepping.stone/
+Your job 24361 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24362 ("migrate") has been submitted
+panmixia/
+Your job 24363 ("migrate") has been submitted
+simrep2/
+10island/
+Your job 24364 ("migrate") has been submitted
+10stepping.stone/
+Your job 24365 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24366 ("migrate") has been submitted
+5island/
+Your job 24367 ("migrate") has been submitted
+5stepping.stone/
+Your job 24368 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24369 ("migrate") has been submitted
+panmixia/
+Your job 24370 ("migrate") has been submitted
+simrep3/
+10island/
+Your job 24371 ("migrate") has been submitted
+10stepping.stone/
+Your job 24372 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24373 ("migrate") has been submitted
+5island/
+Your job 24374 ("migrate") has been submitted
+5stepping.stone/
+Your job 24375 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24376 ("migrate") has been submitted
+panmixia/
+Your job 24377 ("migrate") has been submitted
+simrep4/
+10island/
+Your job 24378 ("migrate") has been submitted
+10stepping.stone/
+Your job 24379 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24380 ("migrate") has been submitted
+5island/
+Your job 24381 ("migrate") has been submitted
+5stepping.stone/
+Your job 24382 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24383 ("migrate") has been submitted
+panmixia/
+Your job 24384 ("migrate") has been submitted
+simrep5/
+10island/
+Your job 24385 ("migrate") has been submitted
+10stepping.stone/
+Your job 24386 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24387 ("migrate") has been submitted
+5island/
+Your job 24388 ("migrate") has been submitted
+5stepping.stone/
+Your job 24389 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24390 ("migrate") has been submitted
+panmixia/
+Your job 24391 ("migrate") has been submitted
+simrep6/
+10island/
+Your job 24392 ("migrate") has been submitted
+10stepping.stone/
+Your job 24393 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24394 ("migrate") has been submitted
+5island/
+Your job 24395 ("migrate") has been submitted
+5stepping.stone/
+Your job 24396 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24397 ("migrate") has been submitted
+panmixia/
+Your job 24398 ("migrate") has been submitted
+simrep7/
+10island/
+Your job 24399 ("migrate") has been submitted
+10stepping.stone/
+Your job 24400 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24401 ("migrate") has been submitted
+5island/
+Your job 24402 ("migrate") has been submitted
+5stepping.stone/
+Your job 24403 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24404 ("migrate") has been submitted
+panmixia/
+Your job 24405 ("migrate") has been submitted
+simrep8/
+10island/
+Your job 24406 ("migrate") has been submitted
+10stepping.stone/
+Your job 24407 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24408 ("migrate") has been submitted
+5island/
+Your job 24409 ("migrate") has been submitted
+5stepping.stone/
+Your job 24410 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24411 ("migrate") has been submitted
+panmixia/
+Your job 24412 ("migrate") has been submitted
+simrep9/
+10island/
+Your job 24413 ("migrate") has been submitted
+10stepping.stone/
+Your job 24414 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24415 ("migrate") has been submitted
+5island/
+Your job 24416 ("migrate") has been submitted
+5stepping.stone/
+Your job 24417 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24418 ("migrate") has been submitted
+panmixia/
+Your job 24419 ("migrate") has been submitted
+done submitting 70 runs
+
+[sgulamhu@campusrocks3 ~/migrate_mtdna_stepstone_g10k_Nl6_m0.001]$ ../submitter_all_ibd.sh
+simrep1/
+10island/
+Your job 24420 ("migrate") has been submitted
+10stepping.stone/
+Your job 24421 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24422 ("migrate") has been submitted
+5island/
+Your job 24423 ("migrate") has been submitted
+5stepping.stone/
+Your job 24424 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24425 ("migrate") has been submitted
+panmixia/
+Your job 24426 ("migrate") has been submitted
+simrep10/
+10island/
+Your job 24427 ("migrate") has been submitted
+10stepping.stone/
+Your job 24428 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24429 ("migrate") has been submitted
+5island/
+Your job 24430 ("migrate") has been submitted
+5stepping.stone/
+Your job 24431 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24432 ("migrate") has been submitted
+panmixia/
+Your job 24433 ("migrate") has been submitted
+simrep2/
+10island/
+Your job 24434 ("migrate") has been submitted
+10stepping.stone/
+Your job 24435 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24436 ("migrate") has been submitted
+5island/
+Your job 24437 ("migrate") has been submitted
+5stepping.stone/
+Your job 24438 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24439 ("migrate") has been submitted
+panmixia/
+Your job 24440 ("migrate") has been submitted
+simrep3/
+10island/
+Your job 24441 ("migrate") has been submitted
+10stepping.stone/
+Your job 24442 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24443 ("migrate") has been submitted
+5island/
+Your job 24444 ("migrate") has been submitted
+5stepping.stone/
+Your job 24445 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24446 ("migrate") has been submitted
+panmixia/
+Your job 24447 ("migrate") has been submitted
+simrep4/
+10island/
+Your job 24448 ("migrate") has been submitted
+10stepping.stone/
+Your job 24449 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24450 ("migrate") has been submitted
+5island/
+Your job 24451 ("migrate") has been submitted
+5stepping.stone/
+Your job 24452 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24453 ("migrate") has been submitted
+panmixia/
+Your job 24454 ("migrate") has been submitted
+simrep5/
+10island/
+Your job 24455 ("migrate") has been submitted
+10stepping.stone/
+Your job 24456 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24457 ("migrate") has been submitted
+5island/
+Your job 24458 ("migrate") has been submitted
+5stepping.stone/
+Your job 24459 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24460 ("migrate") has been submitted
+panmixia/
+Your job 24461 ("migrate") has been submitted
+simrep6/
+10island/
+Your job 24462 ("migrate") has been submitted
+10stepping.stone/
+Your job 24463 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24464 ("migrate") has been submitted
+5island/
+Your job 24465 ("migrate") has been submitted
+5stepping.stone/
+Your job 24466 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24467 ("migrate") has been submitted
+panmixia/
+Your job 24468 ("migrate") has been submitted
+simrep7/
+10island/
+Your job 24469 ("migrate") has been submitted
+10stepping.stone/
+Your job 24470 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24471 ("migrate") has been submitted
+5island/
+Your job 24472 ("migrate") has been submitted
+5stepping.stone/
+Your job 24473 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24474 ("migrate") has been submitted
+panmixia/
+Your job 24475 ("migrate") has been submitted
+simrep8/
+10island/
+Your job 24476 ("migrate") has been submitted
+10stepping.stone/
+Your job 24477 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24478 ("migrate") has been submitted
+5island/
+Your job 24479 ("migrate") has been submitted
+5stepping.stone/
+Your job 24480 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24481 ("migrate") has been submitted
+panmixia/
+Your job 24482 ("migrate") has been submitted
+simrep9/
+10island/
+Your job 24483 ("migrate") has been submitted
+10stepping.stone/
+Your job 24484 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24485 ("migrate") has been submitted
+5island/
+Your job 24486 ("migrate") has been submitted
+5stepping.stone/
+Your job 24487 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24488 ("migrate") has been submitted
+panmixia/
+Your job 24489 ("migrate") has been submitted
+done submitting 70 runs
+
+
+[sgulamhu@campusrocks3 ~/migrate_mtdna_stepstone_g10k_Nl6_m0.0001]$ ../submitter_all_ibd.sh
+simrep1/
+10island/
+Your job 24490 ("migrate") has been submitted
+10stepping.stone/
+Your job 24491 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24492 ("migrate") has been submitted
+5island/
+Your job 24493 ("migrate") has been submitted
+5stepping.stone/
+Your job 24494 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24495 ("migrate") has been submitted
+panmixia/
+Your job 24496 ("migrate") has been submitted
+simrep10/
+10island/
+Your job 24497 ("migrate") has been submitted
+10stepping.stone/
+Your job 24498 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24499 ("migrate") has been submitted
+5island/
+Your job 24500 ("migrate") has been submitted
+5stepping.stone/
+Your job 24501 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24502 ("migrate") has been submitted
+panmixia/
+Your job 24503 ("migrate") has been submitted
+simrep2/
+10island/
+Your job 24504 ("migrate") has been submitted
+10stepping.stone/
+Your job 24505 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24506 ("migrate") has been submitted
+5island/
+Your job 24507 ("migrate") has been submitted
+5stepping.stone/
+Your job 24508 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24509 ("migrate") has been submitted
+panmixia/
+Your job 24510 ("migrate") has been submitted
+simrep3/
+10island/
+Your job 24511 ("migrate") has been submitted
+10stepping.stone/
+Your job 24512 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24513 ("migrate") has been submitted
+5island/
+Your job 24514 ("migrate") has been submitted
+5stepping.stone/
+Your job 24515 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24516 ("migrate") has been submitted
+panmixia/
+Your job 24517 ("migrate") has been submitted
+simrep4/
+10island/
+Your job 24518 ("migrate") has been submitted
+10stepping.stone/
+Your job 24519 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24520 ("migrate") has been submitted
+5island/
+Your job 24521 ("migrate") has been submitted
+5stepping.stone/
+Your job 24522 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24523 ("migrate") has been submitted
+panmixia/
+Your job 24524 ("migrate") has been submitted
+simrep5/
+10island/
+Your job 24525 ("migrate") has been submitted
+10stepping.stone/
+Your job 24526 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24527 ("migrate") has been submitted
+5island/
+Your job 24528 ("migrate") has been submitted
+5stepping.stone/
+Your job 24529 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24530 ("migrate") has been submitted
+panmixia/
+Your job 24531 ("migrate") has been submitted
+simrep6/
+10island/
+Your job 24532 ("migrate") has been submitted
+10stepping.stone/
+Your job 24533 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24534 ("migrate") has been submitted
+5island/
+Your job 24535 ("migrate") has been submitted
+5stepping.stone/
+Your job 24536 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24537 ("migrate") has been submitted
+panmixia/
+Your job 24538 ("migrate") has been submitted
+simrep7/
+10island/
+Your job 24539 ("migrate") has been submitted
+10stepping.stone/
+Your job 24540 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24541 ("migrate") has been submitted
+5island/
+Your job 24542 ("migrate") has been submitted
+5stepping.stone/
+Your job 24543 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24544 ("migrate") has been submitted
+panmixia/
+Your job 24545 ("migrate") has been submitted
+simrep8/
+10island/
+Your job 24546 ("migrate") has been submitted
+10stepping.stone/
+Your job 24547 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24548 ("migrate") has been submitted
+5island/
+Your job 24549 ("migrate") has been submitted
+5stepping.stone/
+Your job 24550 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24551 ("migrate") has been submitted
+panmixia/
+Your job 24552 ("migrate") has been submitted
+simrep9/
+10island/
+Your job 24553 ("migrate") has been submitted
+10stepping.stone/
+Your job 24554 ("migrate") has been submitted
+10stepping.stone1/
+Your job 24555 ("migrate") has been submitted
+5island/
+Your job 24556 ("migrate") has been submitted
+5stepping.stone/
+Your job 24557 ("migrate") has been submitted
+5stepping.stone1/
+Your job 24558 ("migrate") has been submitted
+panmixia/
+Your job 24559 ("migrate") has been submitted
+done submitting 70 runs
 ```
